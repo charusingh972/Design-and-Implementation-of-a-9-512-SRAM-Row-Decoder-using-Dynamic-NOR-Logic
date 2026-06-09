@@ -270,7 +270,3 @@ This project provided practical experience in:
 * Verification methodologies in VLSI design
 
 ---
-
-
-* Amit Kumar Ratrey
-* Mohammad Umar
